@@ -5,9 +5,6 @@
   >
     <nav class="container-lux flex h-20 items-center justify-between gap-5">
       <RouterLink to="/" class="flex items-center gap-3" aria-label="Glow & Purity home">
-        <span class="grid h-10 w-10 place-items-center rounded-full bg-ink font-display text-xl text-ivory">
-          G
-        </span>
         <span class="font-display text-2xl font-bold text-ink">Glow & Purity</span>
       </RouterLink>
 
