@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700&family=Battambang:wght@400;700;900&family=Moul&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, sans-serif;
+  color: #24201f;
+  background: #fdfaf6;
+}
+
+html.lang-km, html.lang-km body, html.lang-km * {
+  font-family: 'Battambang', Inter, sans-serif !important;
+}
+
+html.lang-km nav a,
+html.lang-km h1,
+html.lang-km h2,
+html.lang-km h3,
+html.lang-km h4,
+html.lang-km h5,
+html.lang-km h6,
+html.lang-km .font-display {
+  font-family: 'Moul', 'Playfair Display', serif !important;
+  font-weight: 400 !important;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.admin-card {
+  border: 1px solid rgba(185, 130, 114, 0.08);
+  border-radius: 1.5rem;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 10px 40px rgba(185, 130, 114, 0.05), 0 1px 3px rgba(0,0,0,0.02);
+  backdrop-filter: blur(10px);
+}
+
+.dark .admin-card {
+  border-color: rgba(255, 255, 255, 0.06);
+  background: rgba(31, 41, 55, 0.6);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+.admin-input {
+  width: 100%;
+  border-radius: 0.9rem;
+  border: 1px solid rgba(185, 130, 114, 0.2);
+  background: rgba(255, 255, 255, 0.82);
+  padding: 0.78rem 0.9rem;
+  outline: none;
+}
+
+.dark .admin-input {
+  border-color: rgba(255, 255, 255, 0.1);
+  background: rgba(17, 24, 39, 0.72);
+  color: white;
+}
+
+.admin-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  border-radius: 0.95rem;
+  background: #24201f;
+  color: #fffaf4;
+  padding: 0.75rem 1rem;
+  font-weight: 800;
+}
+
+.dark .admin-btn {
+  background: #e88879;
+}
+
+.toast-enter-active,
+.toast-leave-active {
+  transition:
+    opacity 180ms ease,
+    transform 180ms ease;
+}
+
+.toast-enter-from,
+.toast-leave-to {
+  opacity: 0;
+  transform: translateY(-10px) translateX(10px);
+}

@@ -1,0 +1,53 @@
+{
+  "nav": {
+    "dashboard": "ផ្ទាំងគ្រប់គ្រង",
+    "products": "ផលិតផល",
+    "promotions": "ប្រូម៉ូសិន",
+    "categories": "ប្រភេទ",
+    "orders": "ការបញ្ជាទិញ",
+    "users": "អ្នកប្រើប្រាស់",
+    "inventory": "ស្តុក",
+    "reviews": "ការវាយតម្លៃ",
+    "settings": "ការកំណត់"
+  },
+  "header": {
+    "welcome_back": "សូមស្វាគមន៍ត្រឡប់មកវិញ",
+    "logout": "ចាកចេញ",
+    "hq": "ទីស្នាក់ការកណ្តាលពាណិជ្ជកម្ម"
+  },
+  "common": {
+    "dashboard": "ផ្ទាំងគ្រប់គ្រង",
+    "revenue_tracking": "ការតាមដានចំណូល",
+    "recent_activity": "សកម្មភាពថ្មីៗ",
+    "revenue": "ចំណូល",
+    "orders": "ការបញ្ជាទិញ",
+    "products": "ផលិតផល",
+    "low_stock": "ស្តុកជិតអស់",
+    "live_from_orders": "ផ្ទាល់ពីការបញ្ជាទិញ",
+    "live_order_volume": "ចំនួនការបញ្ជាទិញផ្ទាល់",
+    "mongodb_inventory": "បញ្ជីសារពើភណ្ឌ",
+    "needs_reorder_review": "ត្រូវការពិនិត្យដើម្បីបញ្ជាទិញឡើងវិញ",
+    "order": "ការបញ្ជាទិញ",
+    "customer": "អតិថិជន",
+    "total": "សរុប",
+    "payment": "ការទូទាត់",
+    "delivery": "ការដឹកជញ្ជូន",
+    "status": "ស្ថានភាព",
+    "date": "កាលបរិច្ឆេទ",
+    "actions": "សកម្មភាព",
+    "add_product": "បន្ថែមផលិតផល",
+    "search_products": "ស្វែងរកផលិតផល...",
+    "category": "ប្រភេទ",
+    "price": "តម្លៃ",
+    "stock": "ស្តុក",
+    "edit": "កែប្រែ",
+    "delete": "លុប",
+    "save": "រក្សាទុក",
+    "cancel": "បោះបង់",
+    "users": "អ្នកប្រើប្រាស់",
+    "settings": "ការកំណត់",
+    "inventory": "ស្តុក",
+    "promotions": "ប្រូម៉ូសិន",
+    "categories": "ប្រភេទ"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "nav": {
+    "shop": "ហាង",
+    "categories": "ប្រភេទ",
+    "best_sellers": "លក់ដាច់បំផុត",
+    "new_arrivals": "មកដល់ថ្មី",
+    "about": "អំពីយើង",
+    "contact": "ទំនាក់ទំនង"
+  },
+  "common": {
+    "shop": "ហាង",
+    "categories": "ប្រភេទ",
+    "best_sellers": "លក់ដាច់បំផុត",
+    "new_arrivals": "មកដល់ថ្មី",
+    "about": "អំពីយើង",
+    "contact": "ទំនាក់ទំនង",
+    "cart": "កន្ត្រកទំនិញ",
+    "checkout": "ទូទាត់ប្រាក់",
+    "wishlist": "បញ្ជីចង់បាន",
+    "profile": "គណនី",
+    "login": "ចូល",
+    "register": "ចុះឈ្មោះ",
+    "logout": "ចាកចេញ",
+    "add_to_cart": "បន្ថែមទៅកន្ត្រក",
+    "buy_now": "ទិញឥឡូវនេះ",
+    "total": "សរុប",
+    "subtotal": "សរុបរង",
+    "shipping": "ការដឹកជញ្ជូន",
+    "taxes": "ពន្ធ",
+    "discover_the_glow": "ស្វែងយល់ពីភាពស្រស់ស្អាត",
+    "shop_the_collection": "ទិញឥឡូវនេះ",
+    "our_best_sellers": "ផលិតផលលក់ដាច់បំផុតរបស់យើង",
+    "view_all": "មើលទាំងអស់"
+  }
+}

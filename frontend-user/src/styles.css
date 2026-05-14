@@ -1,0 +1,233 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600;700;800&family=Battambang:wght@400;700;900&family=Moul&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Warmer, softer ink color instead of harsh black */
+  color: #2c2423; 
+  background: #fffcfb;
+  font-family: 'Outfit', sans-serif;
+  
+  /* Brand color variables for CSS usage */
+  --color-rosegold: #e8a598;
+  --color-blush: #f4d5d1;
+}
+
+html.lang-km, html.lang-km body, html.lang-km * {
+  font-family: 'Battambang', 'Outfit', sans-serif !important;
+}
+
+html.lang-km nav a,
+html.lang-km h1,
+html.lang-km h2,
+html.lang-km h3,
+html.lang-km h4,
+html.lang-km h5,
+html.lang-km h6,
+html.lang-km .font-display,
+html.lang-km .nav-link {
+  font-family: 'Moul', 'Cormorant Garamond', serif !important;
+  font-weight: 400 !important;
+  line-height: 1.6;
+}
+
+/* Override Tailwind's display font to use the new elegant serif */
+@layer utilities {
+  .font-display {
+    font-family: 'Cormorant Garamond', serif;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  overflow-x: hidden;
+  /* Ambient, soft iridescent blush/pearl background */
+  background:
+    radial-gradient(circle at top left, rgba(244, 213, 209, 0.4), transparent 45rem),
+    radial-gradient(circle at bottom right, rgba(232, 165, 152, 0.15), transparent 45rem),
+    linear-gradient(180deg, #fffcfb 0%, #fcf6f5 50%, #fffcfb 100%);
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+a,
+input,
+textarea,
+select {
+  -webkit-tap-highlight-color: transparent;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Elegant Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(232, 165, 152, 0.4);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(232, 165, 152, 0.7);
+}
+
+.container-lux {
+  width: min(1180px, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+/* Upgraded, highly-polished glassmorphism */
+.glass {
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  background: rgba(255, 255, 255, 0.45);
+  box-shadow: 0 10px 40px rgba(232, 165, 152, 0.12); /* Subtle rose-gold shadow */
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  min-height: 3.25rem; /* Slightly taller for a more premium tap target */
+  border-radius: 999px;
+  /* Soft gradient instead of flat color */
+  background: linear-gradient(135deg, #2c2423 0%, #4a3b39 100%);
+  color: #fffcfb;
+  padding: 0.85rem 1.75rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  transition: all 300ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px) scale(1.02);
+  /* Double shadow: one dark for depth, one pink for glow */
+  box-shadow: 0 15px 35px rgba(44, 36, 35, 0.25), 0 8px 20px rgba(232, 165, 152, 0.2);
+  background: linear-gradient(135deg, #1f1918 0%, #362b29 100%);
+}
+
+.btn-primary:active {
+  transform: translateY(0) scale(0.98);
+}
+
+.btn-soft {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 3rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.85);
+  color: #2c2423;
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  border: 1px solid rgba(232, 165, 152, 0.25);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+  transition: all 300ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-soft:hover {
+  background: #ffffff;
+  border-color: rgba(232, 165, 152, 0.5);
+  box-shadow: 0 8px 25px rgba(232, 165, 152, 0.12);
+  transform: translateY(-2px);
+}
+
+.lux-input {
+  width: 100%;
+  border-radius: 1.25rem; /* Softer, rounder corners */
+  border: 1px solid rgba(232, 165, 152, 0.3);
+  background: rgba(255, 255, 255, 0.6);
+  padding: 1rem 1.25rem;
+  outline: none;
+  font-family: 'Outfit', sans-serif;
+  color: #2c2423;
+  transition: all 300ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.lux-input::placeholder {
+  color: rgba(44, 36, 35, 0.4);
+}
+
+.lux-input:focus {
+  background: #ffffff;
+  border-color: #e8a598;
+  /* Girlie, delicate rose-gold focus ring */
+  box-shadow: 0 0 0 4px rgba(232, 165, 152, 0.15), 0 4px 20px rgba(232, 165, 152, 0.1);
+  transform: translateY(-1px);
+}
+
+/* Silky smooth iOS-style page transitions */
+.page-enter-active,
+.page-leave-active {
+  transition: opacity 400ms ease, transform 400ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.page-enter-from {
+  opacity: 0;
+  transform: scale(0.98) translateY(15px);
+}
+
+.page-leave-to {
+  opacity: 0;
+  transform: scale(0.98) translateY(-15px);
+}
+
+/* Bouncy Toast transitions */
+.toast-enter-active,
+.toast-leave-active {
+  transition: all 400ms cubic-bezier(0.175, 0.885, 0.32, 1.1); /* Slight spring bounce */
+}
+
+.toast-enter-from {
+  opacity: 0;
+  transform: translateY(-20px) scale(0.9);
+}
+
+.toast-leave-to {
+  opacity: 0;
+  transform: scale(0.9);
+}
+
+.line-clamp-1 {
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

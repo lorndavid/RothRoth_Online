@@ -1,0 +1,53 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "products": "Products",
+    "promotions": "Promotions",
+    "categories": "Categories",
+    "orders": "Orders",
+    "users": "Users",
+    "inventory": "Inventory",
+    "reviews": "Reviews",
+    "settings": "Settings"
+  },
+  "header": {
+    "welcome_back": "Welcome back",
+    "logout": "Logout",
+    "hq": "Commerce HQ"
+  },
+  "common": {
+    "dashboard": "Dashboard",
+    "revenue_tracking": "Revenue tracking",
+    "recent_activity": "Recent activity",
+    "revenue": "Revenue",
+    "orders": "Orders",
+    "products": "Products",
+    "low_stock": "Low stock",
+    "live_from_orders": "Live from orders",
+    "live_order_volume": "Live order volume",
+    "mongodb_inventory": "MongoDB inventory",
+    "needs_reorder_review": "Needs reorder review",
+    "order": "Order",
+    "customer": "Customer",
+    "total": "Total",
+    "payment": "Payment",
+    "delivery": "Delivery",
+    "status": "Status",
+    "date": "Date",
+    "actions": "Actions",
+    "add_product": "Add Product",
+    "search_products": "Search products...",
+    "category": "Category",
+    "price": "Price",
+    "stock": "Stock",
+    "edit": "Edit",
+    "delete": "Delete",
+    "save": "Save",
+    "cancel": "Cancel",
+    "users": "Users",
+    "settings": "Settings",
+    "inventory": "Inventory",
+    "promotions": "Promotions",
+    "categories": "Categories"
+  }
+}

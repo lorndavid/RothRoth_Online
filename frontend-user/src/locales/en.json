@@ -1,0 +1,35 @@
+{
+  "nav": {
+    "shop": "Shop",
+    "categories": "Categories",
+    "best_sellers": "Best Sellers",
+    "new_arrivals": "New Arrivals",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "common": {
+    "shop": "Shop",
+    "categories": "Categories",
+    "best_sellers": "Best Sellers",
+    "new_arrivals": "New Arrivals",
+    "about": "About",
+    "contact": "Contact",
+    "cart": "Cart",
+    "checkout": "Checkout",
+    "wishlist": "Wishlist",
+    "profile": "Profile",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "add_to_cart": "Add to Cart",
+    "buy_now": "Buy Now",
+    "total": "Total",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "taxes": "Taxes",
+    "discover_the_glow": "Discover the Glow",
+    "shop_the_collection": "Shop the Collection",
+    "our_best_sellers": "Our Best Sellers",
+    "view_all": "View all"
+  }
+}

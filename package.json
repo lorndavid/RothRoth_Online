@@ -1,0 +1,24 @@
+{
+  "name": "glow-purity-commerce",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Luxury skincare e-commerce platform with customer storefront, admin dashboard, and Express API.",
+  "workspaces": [
+    "frontend-user",
+    "frontend-admin",
+    "backend"
+  ],
+  "scripts": {
+    "dev:user": "npm run dev -w frontend-user -- --host 127.0.0.1 --port 5173",
+    "dev:admin": "npm run dev -w frontend-admin -- --host 127.0.0.1 --port 5174",
+    "dev:backend": "npm run dev -w backend",
+    "build": "npm run build -w frontend-user && npm run build -w frontend-admin",
+    "build:all": "npm run build -w frontend-user && npm run build -w frontend-admin",
+    "lint": "npm run lint -w backend",
+    "start:backend": "npm run start -w backend",
+    "start": "npm run start:backend"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
